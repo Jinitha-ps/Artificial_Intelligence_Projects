@@ -59,5 +59,4 @@ Users can enter the recipient's name, email purpose, preferred writing tone, and
 ## 👩‍💻 Author
 
 **Jinitha P S**
-└── README.md
-```
+
