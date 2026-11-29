@@ -1,4 +1,5 @@
 # 📧 AI Email Generator Using Google Gemini AI
+![AI-Email-Generator](Email_Banner.png)
 
 ## 📌 Project Overview
 
